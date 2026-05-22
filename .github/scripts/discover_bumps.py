@@ -18,6 +18,8 @@ from datetime import datetime, timezone
 from typing import Any
 
 
+import utils.transport
+import utils.session
 MARKETPLACE_PATH = ".claude-plugin/marketplace.json"
 
 
